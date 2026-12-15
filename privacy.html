@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《三楼的蓝窗帘》隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1c222b;
+      --muted: #5b6472;
+      --border: #dfe4ec;
+      --accent: #245b8f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1318;
+        --card: #171d25;
+        --text: #e6ebf2;
+        --muted: #98a4b5;
+        --border: #2a3340;
+        --accent: #6aa7e0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      color: var(--accent);
+    }
+    .meta {
+      margin: 0 0 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.14rem;
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+    }
+    p, li { font-size: 0.98rem; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin: 6px 0; }
+    .box {
+      background: rgba(36, 91, 143, 0.06);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 12px;
+    }
+    a { color: var(--accent); word-break: break-all; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>《三楼的蓝窗帘》隐私政策</h1>
+    <p class="meta">
+      开发者名称：丛优巽（TapTap 厂商名称：jojo）<br />
+      适用游戏：《三楼的蓝窗帘》<br />
+      更新与生效日期：2026 年 12 月 15 日
+    </p>
+
+    <p>
+      本隐私政策适用于由个人开发者<strong>丛优巽</strong>（TapTap 平台登记厂商名称：<strong>jojo</strong>，以下简称“我们”）开发并提供的互动解谜游戏<strong>《三楼的蓝窗帘》</strong>。我们深知个人信息保护的重要性，特此通过本政策向您清晰说明本游戏的数据处理方式、存储用途、权限使用情况及您的权利与联系渠道。
+    </p>
+
+    <h2>一、我们如何收集与使用您的信息</h2>
+    <p>《三楼的蓝窗帘》为纯单机离线体验游戏，不设后端玩家数据收集服务器，不提供账号注册与登录功能，也不接入任何第三方统计、广告推送或社交分享 SDK。</p>
+    <ul>
+      <li><strong>不收集个人身份与设备追踪信息</strong>：我们在游戏运行期间不会主动收集、读取、存储或向外部上传您的真实姓名、手机号码、身份证件信息、电子邮箱、精确或粗略地理位置、通讯录、相册文件、设备硬件序列号、IMEI、OAID 或 Android ID。</li>
+      <li><strong>仅在您设备本地存储的游戏数据及用途</strong>：为保证单机游玩连续性，游戏仅在您的设备本地存储空间（<code>localStorage</code>）保存如下两类必要运行数据，且这些数据始终留存在您的设备中，不会上传至任何远程服务器：
+        <ul>
+          <li><strong>游戏进度数据</strong>（存储键前缀 <code>blue_curtain.ch1.</code>）：包括当前所处章节与场景、已拾取物品清单、机关与剧情触发标记、手账记录、密码锁状态及手电电量状态，用途为支持「保存进度」「载入游戏」与断点继续游玩。</li>
+          <li><strong>画面、音频与辅助偏好设置</strong>（存储键 <code>blue_curtain.ch1.options</code> 与 <code>blue_curtain_unlocks_v1</code>）：包括音量、人物语音音量、画面亮度、字幕大小、环境声字幕开关、减少闪烁开关、减少晃动开关、心电图显示开关及章节解锁状态，用途为在下次启动时保持您的个人游玩设置。</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>二、设备权限调用说明</h2>
+    <p>本游戏 Android 客户端基于标准应用容器打包，在系统清单中仅保留基础网络声明权限（<code>android.permission.INTERNET</code>）用于兼容容器运行环境。游戏实际运行过程采用全本地资源包加载，<strong>不会申请</strong>相机、麦克风、地理位置、通讯录、日历、通话记录或外部存储写入权限，也不会通过网络权限向外发送玩家个人数据。</p>
+
+    <h2>三、信息共享、转让与公开披露</h2>
+    <p>由于我们不在服务器端采集或保存您的任何个人信息，因此不存在向任何第三方公司、组织或个人共享、委托处理、转让或公开披露您个人信息的行为。</p>
+
+    <h2>四、您的权利与数据管理方式</h2>
+    <p>针对留存在您本机设备中的游戏进度与偏好设置，您享有以下完整控制权利：</p>
+    <ul>
+      <li><strong>查询与浏览</strong>：您可在游戏内的「载入游戏」「背包」「手账」与「设置」界面直接查看当前保存的所有进度及配置内容。</li>
+      <li><strong>修改与覆盖</strong>：您可随时在游戏「设置」菜单修改声音与显示参数，或在「保存进度」界面覆盖指定存档槽位。</li>
+      <li><strong>删除与撤回</strong>：由于全部数据仅存储于您本机设备，您可随时在手机系统「设置 → 应用管理 → 三楼的蓝窗帘 → 存储空间 → 清除数据」，或直接卸载本游戏，即可永久、彻底删除全部本地存档与配置信息。</li>
+    </ul>
+
+    <h2>五、未成年人保护</h2>
+    <p>本游戏不包含线上社交聊天、网络充值及账号体系。若未成年人使用本游戏，建议在监护人知情与指导下合理安排游玩时间并管理本地应用数据。</p>
+
+    <h2>六、隐私政策变更与联系渠道</h2>
+    <p>若未来游戏版本新增联网或账号功能，我们将提前更新本隐私政策并在游戏详情页及启动界面重新向您明示告知。</p>
+    <div class="box">
+      <strong>开发者与联系方式</strong><br />
+      开发者主体：丛优巽（TapTap 厂商名称：jojo）<br />
+      联系邮箱：<a href="mailto:1368162129@qq.com">1368162129@qq.com</a><br />
+      处理时限：如您对本隐私政策或游戏数据处理有任何疑问、建议或投诉，请发送邮件至上述邮箱，我们将在收到来信后 15 个工作日内核查并回复。
+    </div>
+  </main>
+</body>
+</html>
